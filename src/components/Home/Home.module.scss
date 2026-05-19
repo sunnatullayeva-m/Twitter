@@ -1,5 +1,6 @@
 .perent {
     display: flex;
+    flex-wrap: wrap;
 
 
     .ong {
@@ -42,6 +43,8 @@
             text-align: center;
             margin-top: 14px;
             margin-left: 80px;
+            color: black;
+            text-decoration: none;
 
 
             .google {
@@ -59,6 +62,14 @@
                 padding-top: 8px;
                 text-align: center;
                 margin-left: 115px;
+            }
+
+            .page {
+                text-align: center;
+                text-decoration: none;
+                color: black;
+                font-size: 16px;
+                margin-left: 150px;
             }
 
         }
@@ -89,6 +100,9 @@
                 border: none;
                 font-size: 16px;
                 color: #1E97E1;
+                text-decoration: none;
+                padding-top: 15px;
+                padding-left: 10px;
 
             }
 
@@ -107,8 +121,7 @@ form {
     position: absolute;
     width: 100%;
     height: 150vh;
-    background-color: rgba(0, 0, 0, 0.5);
-
+    flex-wrap: wrap;
 
 
     .module {
@@ -147,7 +160,7 @@ form {
         }
 
         .x {
-            margin-left: 230px;
+            margin-left: 450px;
             background-color: transparent;
             border: none;
         }
@@ -196,6 +209,8 @@ form {
 }
 
 
+
+
 .module1 {
     position: absolute;
     width: 700px;
@@ -205,6 +220,7 @@ form {
     background-color: white;
     margin-left: 400px;
     margin-top: 10px;
+    flex-wrap: wrap;
 
     .log1 {
         font-size: 42px;
@@ -220,7 +236,7 @@ form {
     }
 
     .x1 {
-        margin-left: 110px;
+        margin-left: 230px;
         background-color: transparent;
         border: none;
     }
